@@ -1,0 +1,12 @@
+.CON {
+  display: flex;
+  justify-content: center; /* horizontally center */
+  padding: 20px;
+}
+
+.content {
+  display: flex;
+  flex-wrap: wrap;      /* cards wrap ho kar next line me jayenge */
+  gap: 20px;            /* cards ke beech space */
+  justify-content: center; /* center cards horizontally */
+}
